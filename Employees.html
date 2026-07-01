@@ -1,0 +1,47 @@
+<html>
+
+<head></head>
+
+<body>
+
+    <table border="1">
+        <tr>
+            <th>Names</th>
+            <th>id</th>
+            <th>salary</th>
+        </tr>
+        <script>
+            var n = prompt("how many employees do you have?");
+            if (n < 1) {
+                document.write("empty set");
+            }
+            else if (n > 1) {
+                for (var i = 1; i <= n; i++) {
+                    var a = prompt("enter name");
+                    var b = prompt("enter id");
+                    var c = prompt("enter salary");
+                    if (c <= 60000) {
+                        var d = c;
+                    }
+                    else if (c > 60000 && c <= 100000) {
+                        var d = c - (c * 0.10);
+                    }
+                    else if (c > 100000 && c <= 200000) {
+                        var d = c - (c * 0.20);
+                    } else {
+                        var d = c - (c * 0.30);
+                    }
+                    document.write("<tr>");
+                    document.write("<td>" + a + "</td>");
+                    document.write("<td>" + b + "</td>");
+                    document.write("<td>" + d + "</td>");
+                    document.write("</tr>");
+
+
+                }
+            }
+        </script>
+    </table>
+</body>
+
+</html>
